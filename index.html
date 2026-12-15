@@ -129,8 +129,33 @@ and cost auditor at Hyatt Hotels Corporation (2006–2020).</p>
   </div>
 </article>
 
-<p class="muted" data-lang="en">More projects are on the way: A/B test analysis, demand forecasting and reorder point.</p>
-<p class="muted" data-lang="ru">Скоро здесь появятся новые проекты: анализ A/B-теста, прогноз спроса и точка дозаказа.</p>
+<article class="card">
+  <span class="label" data-lang="en">Pet project on open data · Kaggle "Mobile Games A/B Testing: Cookie Cats" (from DataCamp)</span>
+  <span class="label" data-lang="ru">Учебный проект на открытых данных · Kaggle «Mobile Games A/B Testing: Cookie Cats» (из DataCamp)</span>
+  <h3 data-lang="en">Mobile game A/B test: move the first gate from level 30 to 40?</h3>
+  <h3 data-lang="ru">A/B-тест мобильной игры: переносить ли первые «ворота» с 30-го уровня на 40-й?</h3>
+  <p data-lang="en"><b>Question:</b> does a later gate keep more players? 90,188 players, data checks (outliers, sample ratio mismatch),
+  two-proportion z-tests, bootstrap and Mann-Whitney in Python and SQL (DuckDB).</p>
+  <p data-lang="ru"><b>Задача:</b> удержит ли более поздняя пауза больше игроков? 90 188 игроков: проверки данных (выбросы, перекос групп),
+  z-тесты для долей, бутстрап и тест Манна-Уитни на Python и SQL (DuckDB).</p>
+  <div class="kpis">
+    <div class="kpi"><b>19.0% → 18.2%</b><span data-lang="en">day-7 retention, gate 30 → gate 40</span><span data-lang="ru">удержание 7-го дня, 30 → 40</span></div>
+    <div class="kpi"><b>p = 0.002</b><span data-lang="en">difference is significant; 95% CI −1.33…−0.31 p.p.</span><span data-lang="ru">разница значима; 95% ДИ −1,33…−0,31 п.п.</span></div>
+    <div class="kpi"><b>99.96%</b><span data-lang="en">bootstrap probability that gate 30 is better</span><span data-lang="ru">вероятность по бутстрапу, что 30-й уровень лучше</span></div>
+    <div class="kpi"><b>63%</b><span data-lang="en">of players play under 30 rounds and never reach the gate</span><span data-lang="ru">игроков играют меньше 30 раундов и до ворот не доходят</span></div>
+  </div>
+  <img src="assets/p2_bootstrap_difference.png" alt="Bootstrap distribution of the retention difference" loading="lazy">
+  <p data-lang="en"><b>Decision:</b> keep the gate at level 30 (about 8 fewer active players on day 7 per 1,000 installs otherwise).
+  Before rollout, check the uneven 49.6/50.4 split flagged by the SRM test and add revenue data.</p>
+  <p data-lang="ru"><b>Решение:</b> оставить ворота на 30-м уровне: иначе примерно на 8 активных игроков на 7-й день меньше с каждой 1000 установок.
+  Перед окончательным решением выяснить причину перекоса групп 49,6/50,4 (SRM-тест) и добавить данные о выручке.</p>
+  <div class="links">
+    <a href="https://github.com/hotspur84msk/mobile-game-ab-test-cookie-cats"><span data-lang="en">Code &amp; full write-up →</span><span data-lang="ru">Код и полный разбор →</span></a>
+  </div>
+</article>
+
+<p class="muted" data-lang="en">Next: demand forecasting and reorder point.</p>
+<p class="muted" data-lang="ru">Следующий проект: прогноз спроса и точка дозаказа.</p>
 
 <h2><span data-lang="en">Education</span><span data-lang="ru">Образование</span></h2>
 <ul class="facts" data-lang="en">
