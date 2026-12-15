@@ -1,252 +1,172 @@
 <!DOCTYPE html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Solid Template</title>
-    <link href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:400,600" rel="stylesheet">
-    <link rel="stylesheet" href="dist/css/style.css">
-	<script src="https://unpkg.com/animejs@3.0.1/lib/anime.min.js"></script>
-    <script src="https://unpkg.com/scrollreveal@4.0.0/dist/scrollreveal.min.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sergei Petrushin · Data / BI Analyst</title>
+<meta name="description" content="Sergei Petrushin, Data Analyst / BI Analyst. SQL, Python, Power BI, Tableau. Portfolio of analytics projects.">
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #ffffff; --text: #1d1d1f; --muted: #5f6368; --line: #e3e3df;
+    --accent: #1f5fbf; --accent-soft: #e8f0fc;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141518; --card: #1d1f23; --text: #ececec; --muted: #a0a4ab; --line: #2e3137; --accent: #7aa7ff; --accent-soft: #1f2a3d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.55 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 40px 0 12px; font-weight: 600; }
+  h3 { font-size: 19px; margin: 0 0 6px; }
+  p { margin: 0 0 10px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .role { font-size: 18px; margin: 0 0 4px; }
+  .meta { color: var(--muted); }
+  .lang { display: flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; flex: none; }
+  .lang button { background: transparent; color: var(--muted); border: 0; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  .lang button[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+  .contacts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tag { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font-size: 14px; }
+  ul.facts { margin: 0; padding-left: 20px; }
+  ul.facts li { margin-bottom: 6px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+  .card img { width: 100%; border-radius: 8px; border: 1px solid var(--line); margin: 12px 0; background: #fff; }
+  .label { display: inline-block; font-size: 12px; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 1px 8px; margin-bottom: 10px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 12px 0; }
+  .kpi { border-left: 3px solid var(--accent); padding: 2px 10px; }
+  .kpi b { display: block; font-size: 22px; }
+  .kpi span { font-size: 13px; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 8px; font-weight: 600; }
+  .muted { color: var(--muted); font-size: 14px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; }
+  [data-lang] { display: none; }
+  html[lang="en"] [data-lang="en"], html[lang="ru"] [data-lang="ru"] { display: revert; }
+  @media (max-width: 560px) { h1 { font-size: 28px; } header { flex-direction: column-reverse; } }
+</style>
 </head>
-<body class="is-boxed has-animations">
-	<!-- Varioqub experiments -->
-<script type="text/javascript">
-(function(e, x, pe, r, i, me, nt){
-e[i]=e[i]||function(){(e[i].a=e[i].a||[]).push(arguments)},
-me=x.createElement(pe),me.async=1,me.src=r,nt=x.getElementsByTagName(pe)[0],nt.parentNode.insertBefore(me,nt)})
-(window, document, 'script', 'https://abt.s3.yandex.net/expjs/latest/exp.js', 'ymab');
-ymab('metrika.96896381', 'init'/*, {clientFeatures}, {callback}*/);
-</script>
-	<!-- Yandex.Metrika counter -->
-<script type="text/javascript" >
-   (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-   m[i].l=1*new Date();
-   for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-   k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-   (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+<body>
+<div class="wrap">
 
-   ym(96896381, "init", {
-        clickmap:true,
-        trackLinks:true,
-        accurateTrackBounce:true
-   });
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/96896381" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
-    <div class="body-wrap">
-        <header class="site-header">
-            <div class="container">
-                <div class="site-header-inner">
-                    <div class="brand header-brand">
-                        <h1 class="m-0">
-							<a href="#">
-								<img class="header-logo-image" src="dist/images/logo.svg" alt="Logo">
-                            </a>
-                        </h1>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <main>
-            <section class="hero">
-                <div class="container">
-                    <div class="hero-inner">
-						<div class="hero-copy">
-	                        <h1 class="hero-title mt-0">Landing template for startups</h1>
-	                        <p class="hero-paragraph">Our landing page template works on all devices, so you only have to set it up once, and get beautiful results forever.</p>
-	                        <div class="hero-cta"><a class="button button-primary" href="#">Pre order now</a><a class="button" href="#">Get in touch</a></div>
-						</div>
-						<div class="hero-figure anime-element">
-							<svg class="placeholder" width="528" height="396" viewBox="0 0 528 396">
-								<rect width="528" height="396" style="fill:transparent;" />
-							</svg>
-							<div class="hero-figure-box hero-figure-box-01" data-rotation="45deg"></div>
-							<div class="hero-figure-box hero-figure-box-02" data-rotation="-45deg"></div>
-							<div class="hero-figure-box hero-figure-box-03" data-rotation="0deg"></div>
-							<div class="hero-figure-box hero-figure-box-04" data-rotation="-135deg"></div>
-							<div class="hero-figure-box hero-figure-box-05"></div>
-							<div class="hero-figure-box hero-figure-box-06"></div>
-							<div class="hero-figure-box hero-figure-box-07"></div>
-							<div class="hero-figure-box hero-figure-box-08" data-rotation="-22deg"></div>
-							<div class="hero-figure-box hero-figure-box-09" data-rotation="-52deg"></div>
-							<div class="hero-figure-box hero-figure-box-10" data-rotation="-50deg"></div>
-						</div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="features section">
-                <div class="container">
-					<div class="features-inner section-inner has-bottom-divider">
-                        <div class="features-wrap">
-                            <div class="feature text-center is-revealing">
-                                <div class="feature-inner">
-                                    <div class="feature-icon">
-										<img src="dist/images/feature-icon-01.svg" alt="Feature 01">
-                                    </div>
-                                    <h4 class="feature-title mt-24">Be Productive</h4>
-                                    <p class="text-sm mb-0">Fermentum posuere urna nec tincidunt praesent semper feugiat nibh. A arcu cursus vitae congue mauris. Nam at lectus urna duis convallis. Mauris rhoncus aenean vel elit scelerisque mauris.</p>
-                                </div>
-                            </div>
-							<div class="feature text-center is-revealing">
-                                <div class="feature-inner">
-                                    <div class="feature-icon">
-										<img src="dist/images/feature-icon-02.svg" alt="Feature 02">
-                                    </div>
-                                    <h4 class="feature-title mt-24">Be Productive</h4>
-                                    <p class="text-sm mb-0">Fermentum posuere urna nec tincidunt praesent semper feugiat nibh. A arcu cursus vitae congue mauris. Nam at lectus urna duis convallis. Mauris rhoncus aenean vel elit scelerisque mauris.</p>
-                                </div>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <div class="feature-inner">
-                                    <div class="feature-icon">
-										<img src="dist/images/feature-icon-03.svg" alt="Feature 03">
-                                    </div>
-                                    <h4 class="feature-title mt-24">Be Productive</h4>
-                                    <p class="text-sm mb-0">Fermentum posuere urna nec tincidunt praesent semper feugiat nibh. A arcu cursus vitae congue mauris. Nam at lectus urna duis convallis. Mauris rhoncus aenean vel elit scelerisque mauris.</p>
-                                </div>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <div class="feature-inner">
-                                    <div class="feature-icon">
-										<img src="dist/images/feature-icon-04.svg" alt="Feature 04">
-                                    </div>
-                                    <h4 class="feature-title mt-24">Be Productive</h4>
-                                    <p class="text-sm mb-0">Fermentum posuere urna nec tincidunt praesent semper feugiat nibh. A arcu cursus vitae congue mauris. Nam at lectus urna duis convallis. Mauris rhoncus aenean vel elit scelerisque mauris.</p>
-                                </div>
-                            </div>
-							<div class="feature text-center is-revealing">
-                                <div class="feature-inner">
-                                    <div class="feature-icon">
-										<img src="dist/images/feature-icon-05.svg" alt="Feature 05">
-                                    </div>
-                                    <h4 class="feature-title mt-24">Be Productive</h4>
-                                    <p class="text-sm mb-0">Fermentum posuere urna nec tincidunt praesent semper feugiat nibh. A arcu cursus vitae congue mauris. Nam at lectus urna duis convallis. Mauris rhoncus aenean vel elit scelerisque mauris.</p>
-                                </div>
-                            </div>
-                            <div class="feature text-center is-revealing">
-                                <div class="feature-inner">
-                                    <div class="feature-icon">
-										<img src="dist/images/feature-icon-06.svg" alt="Feature 06">
-                                    </div>
-                                    <h4 class="feature-title mt-24">Be Productive</h4>
-                                    <p class="text-sm mb-0">Fermentum posuere urna nec tincidunt praesent semper feugiat nibh. A arcu cursus vitae congue mauris. Nam at lectus urna duis convallis. Mauris rhoncus aenean vel elit scelerisque mauris.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="pricing section">
-                <div class="container-sm">
-                    <div class="pricing-inner section-inner">
-                        <div class="pricing-header text-center">
-                            <h2 class="section-title mt-0">Unlimited for all</h2>
-                            <p class="section-paragraph mb-0">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut ad quis nostrud.</p>
-                        </div>
-						<div class="pricing-tables-wrap">
-                            <div class="pricing-table">
-                                <div class="pricing-table-inner is-revealing">
-                                    <div class="pricing-table-main">
-                                        <div class="pricing-table-header pb-24">
-                                            <div class="pricing-table-price"><span class="pricing-table-price-currency h2">$</span><span class="pricing-table-price-amount h1">49</span><span class="text-xs">/month</span></div>
-                                        </div>
-										<div class="pricing-table-features-title text-xs pt-24 pb-24">What you will get</div>
-                                        <ul class="pricing-table-features list-reset text-xs">
-                                            <li>
-                                                <span>Lorem ipsum dolor sit nisi</span>
-                                            </li>
-                                            <li>
-                                                <span>Lorem ipsum dolor sit nisi</span>
-                                            </li>
-                                            <li>
-                                                <span>Lorem ipsum dolor sit nisi</span>
-                                            </li>
-											<li>
-												<span>Lorem ipsum dolor sit nisi</span>
-											</li>
-                                        </ul>
-                                    </div>
-                                    <div class="pricing-table-cta mb-8">
-                                        <a class="button button-primary button-shadow button-block" href="#">Pre order now</a>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-			<section class="cta section">
-				<div class="container">
-					<div class="cta-inner section-inner">
-						<h3 class="section-title mt-0">Still not convinced on buying?</h3>
-						<div class="cta-cta">
-							<a class="button button-primary button-wide-mobile" href="#">Get in touch</a>
-						</div>
-					</div>
-				</div>
-			</section>
-        </main>
-
-        <footer class="site-footer">
-            <div class="container">
-                <div class="site-footer-inner">
-                    <div class="brand footer-brand">
-						<a href="#">
-							<img class="header-logo-image" src="dist/images/logo.svg" alt="Logo">
-						</a>
-                    </div>
-                    <ul class="footer-links list-reset">
-                        <li>
-                            <a href="#">Contact</a>
-                        </li>
-                        <li>
-                            <a href="#">About us</a>
-                        </li>
-                        <li>
-                            <a href="#">FAQ's</a>
-                        </li>
-                        <li>
-                            <a href="#">Support</a>
-                        </li>
-                    </ul>
-                    <ul class="footer-social-links list-reset">
-                        <li>
-                            <a href="#">
-                                <span class="screen-reader-text">Facebook</span>
-                                <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M6.023 16L6 9H3V6h3V4c0-2.7 1.672-4 4.08-4 1.153 0 2.144.086 2.433.124v2.821h-1.67c-1.31 0-1.563.623-1.563 1.536V6H13l-1 3H9.28v7H6.023z" fill="#0270D7"/>
-                                </svg>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#">
-                                <span class="screen-reader-text">Twitter</span>
-                                <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M16 3c-.6.3-1.2.4-1.9.5.7-.4 1.2-1 1.4-1.8-.6.4-1.3.6-2.1.8-.6-.6-1.5-1-2.4-1-1.7 0-3.2 1.5-3.2 3.3 0 .3 0 .5.1.7-2.7-.1-5.2-1.4-6.8-3.4-.3.5-.4 1-.4 1.7 0 1.1.6 2.1 1.5 2.7-.5 0-1-.2-1.5-.4C.7 7.7 1.8 9 3.3 9.3c-.3.1-.6.1-.9.1-.2 0-.4 0-.6-.1.4 1.3 1.6 2.3 3.1 2.3-1.1.9-2.5 1.4-4.1 1.4H0c1.5.9 3.2 1.5 5 1.5 6 0 9.3-5 9.3-9.3v-.4C15 4.3 15.6 3.7 16 3z" fill="#0270D7"/>
-                                </svg>
-                            </a>
-                        </li>
-                        <li>
-                            <a href="#">
-                                <span class="screen-reader-text">Google</span>
-                                <svg width="16" height="16" xmlns="http://www.w3.org/2000/svg">
-                                    <path d="M7.9 7v2.4H12c-.2 1-1.2 3-4 3-2.4 0-4.3-2-4.3-4.4 0-2.4 2-4.4 4.3-4.4 1.4 0 2.3.6 2.8 1.1l1.9-1.8C11.5 1.7 9.9 1 8 1 4.1 1 1 4.1 1 8s3.1 7 7 7c4 0 6.7-2.8 6.7-6.8 0-.5 0-.8-.1-1.2H7.9z" fill="#0270D7"/>
-                                </svg>
-                            </a>
-                        </li>
-                    </ul>
-                    <div class="footer-copyright">&copy; 2019 Solid, all rights reserved</div>
-                </div>
-            </div>
-        </footer>
+<header>
+  <div>
+    <h1><span data-lang="en">Sergei Petrushin</span><span data-lang="ru">Сергей Петрушин</span></h1>
+    <p class="role" data-lang="en">Data Analyst / BI Analyst</p>
+    <p class="role" data-lang="ru">Аналитик данных / BI-аналитик</p>
+    <p class="meta" data-lang="en">Da Nang, Vietnam · open to full-time remote · English C1</p>
+    <p class="meta" data-lang="ru">Дананг, Вьетнам · полная удалёнка · английский C1</p>
+    <div class="contacts">
+      <a href="mailto:sjabrail@gmail.com">sjabrail@gmail.com</a>
+      <a href="https://www.linkedin.com/in/sergei-petrushin-a16689262/">LinkedIn</a>
+      <a href="https://github.com/hotspur84msk">GitHub</a>
     </div>
+  </div>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-set="en" aria-pressed="true">EN</button>
+    <button type="button" data-set="ru" aria-pressed="false">RU</button>
+  </div>
+</header>
 
-    <script src="dist/js/main.min.js"></script>
+<h2><span data-lang="en">About</span><span data-lang="ru">Обо мне</span></h2>
+<p data-lang="en">I turn sales and customer data into dashboards, forecasts and decisions.
+Data Analyst at LM-Shop (online retail) since January 2024. Before that: freelance financial consultant (2020–2024)
+and cost auditor at Hyatt Hotels Corporation (2006–2020).</p>
+<p data-lang="ru">Превращаю данные о продажах и клиентах в дашборды, прогнозы и решения.
+С января 2024 года — аналитик данных в LM-Shop (интернет-магазин, розница). До этого — финансовый консультант
+на фрилансе (2020–2024) и аудитор по затратам в Hyatt Hotels Corporation (2006–2020).</p>
+
+<ul class="facts" data-lang="en">
+  <li>5 KPI dashboards for sales managers (Power BI, SQL, ETL)</li>
+  <li>Sales forecast on 3 years of history (prices, seasonality) → 5 dashboards for management, finance, purchasing and HR</li>
+  <li>Cohort analysis → average order value +11% in six months (MySQL, Power BI)</li>
+  <li>Automatic reordering for the whole store network → stock shortages and surpluses −5–15%</li>
+</ul>
+<ul class="facts" data-lang="ru">
+  <li>5 KPI-дашбордов для менеджеров по продажам (Power BI, SQL, ETL)</li>
+  <li>Прогноз продаж на 3 годах истории (цены, сезонность) → 5 дашбордов для руководства, финансов, закупок и HR</li>
+  <li>Когортный анализ → средний чек +11% за полгода (MySQL, Power BI)</li>
+  <li>Автозаказ на всю сеть → дефицит и излишки −5–15%</li>
+</ul>
+
+<h2><span data-lang="en">Stack</span><span data-lang="ru">Стек</span></h2>
+<div class="tags">
+  <span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">ClickHouse</span><span class="tag">DuckDB</span>
+  <span class="tag">Python: pandas, NumPy, Matplotlib</span><span class="tag">Power BI</span><span class="tag">Tableau</span>
+  <span class="tag">Excel</span><span class="tag">Jupyter</span><span class="tag">Git</span>
+  <span class="tag" data-lang="en">Cohort analysis</span><span class="tag" data-lang="ru">Когортный анализ</span>
+  <span class="tag" data-lang="en">Sales forecasting</span><span class="tag" data-lang="ru">Прогноз продаж</span>
+  <span class="tag" data-lang="en">A/B testing</span><span class="tag" data-lang="ru">A/B-тесты</span>
+</div>
+
+<h2><span data-lang="en">Projects</span><span data-lang="ru">Проекты</span></h2>
+
+<article class="card">
+  <span class="label" data-lang="en">Pet project on open data · UCI Online Retail II, CC BY 4.0</span>
+  <span class="label" data-lang="ru">Учебный проект на открытых данных · UCI Online Retail II, CC BY 4.0</span>
+  <h3 data-lang="en">E-commerce: cohort retention, repeat purchases and RFM</h3>
+  <h3 data-lang="ru">Интернет-магазин: когорты, повторные покупки и RFM</h3>
+  <p data-lang="en"><b>Question:</b> how well does an online retailer keep its customers, and who brings the revenue?
+  ~1M transactions over 2 years, cleaned and analysed in SQL (DuckDB) and Python.</p>
+  <p data-lang="ru"><b>Задача:</b> как интернет-магазин удерживает клиентов и на ком держится выручка?
+  Около 1 млн транзакций за 2 года, очистка и анализ на SQL (DuckDB) и Python.</p>
+  <div class="kpis">
+    <div class="kpi"><b>86%</b><span data-lang="en">of revenue from repeat orders</span><span data-lang="ru">выручки — повторные заказы</span></div>
+    <div class="kpi"><b>21%</b><span data-lang="en">of new customers return in month 1</span><span data-lang="ru">новых клиентов возвращаются в 1-й месяц</span></div>
+    <div class="kpi"><b>25% → 68%</b><span data-lang="en">Champions: share of customers → share of revenue</span><span data-lang="ru">Champions: доля клиентов → доля выручки</span></div>
+    <div class="kpi"><b>£592k</b><span data-lang="en">last-year revenue of 293 "at risk" customers</span><span data-lang="ru">выручка за год от 293 клиентов «at risk»</span></div>
+  </div>
+  <img src="assets/p1_retention_curve.png" alt="Retention curve of customer cohorts" loading="lazy">
+  <p data-lang="en"><b>Result:</b> recommendations: win back valuable "at risk" customers before the season, a second-order flow in the first 30 days,
+  pre-season reminders 9–11 months after the first purchase; each to be checked with an A/B test or a hold-out group.</p>
+  <p data-lang="ru"><b>Результат:</b> рекомендации: вернуть ценных клиентов «at risk» до сезона, подтолкнуть ко второму заказу в первые 30 дней,
+  напоминать через 9–11 месяцев после первой покупки; каждую проверять A/B-тестом или контрольной группой.</p>
+  <div class="links">
+    <a href="https://github.com/hotspur84msk/ecommerce-cohort-retention-rfm"><span data-lang="en">Code &amp; full write-up →</span><span data-lang="ru">Код и полный разбор →</span></a>
+  </div>
+</article>
+
+<p class="muted" data-lang="en">More projects are on the way: A/B test analysis, demand forecasting and reorder point.</p>
+<p class="muted" data-lang="ru">Скоро здесь появятся новые проекты: анализ A/B-теста, прогноз спроса и точка дозаказа.</p>
+
+<h2><span data-lang="en">Education</span><span data-lang="ru">Образование</span></h2>
+<ul class="facts" data-lang="en">
+  <li>GeekBrains: Data Analyst (2023)</li>
+  <li>Moscow University for the Humanities: psychology, social work (2008)</li>
+</ul>
+<ul class="facts" data-lang="ru">
+  <li>GeekBrains — «Аналитик данных» (2023)</li>
+  <li>Московский гуманитарный университет — психология, социальная работа (2008)</li>
+</ul>
+
+<footer>
+  <span data-lang="en">Portfolio projects are pet projects on open data; the source and license of each dataset are given on the card and in the repository.</span>
+  <span data-lang="ru">Проекты в портфолио — учебные, на открытых данных; источник и лицензия датасета указаны на карточке и в репозитории.</span>
+</footer>
+
+</div>
+<script>
+  (function () {
+    var root = document.documentElement;
+    function setLang(l) {
+      root.lang = l;
+      document.querySelectorAll('.lang button').forEach(function (b) {
+        b.setAttribute('aria-pressed', b.dataset.set === l ? 'true' : 'false');
+      });
+      try { localStorage.setItem('lang', l); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('lang'); } catch (e) {}
+    var initial = new URLSearchParams(location.search).get('lang') || saved ||
+      ((navigator.language || '').toLowerCase().indexOf('ru') === 0 ? 'ru' : 'en');
+    setLang(initial === 'ru' ? 'ru' : 'en');
+    document.querySelectorAll('.lang button').forEach(function (b) {
+      b.addEventListener('click', function () { setLang(b.dataset.set); });
+    });
+  })();
+</script>
 </body>
 </html>
