@@ -154,8 +154,30 @@ and cost auditor at Hyatt Hotels Corporation (2006–2020).</p>
   </div>
 </article>
 
-<p class="muted" data-lang="en">Next: demand forecasting and reorder point.</p>
-<p class="muted" data-lang="ru">Следующий проект: прогноз спроса и точка дозаказа.</p>
+<article class="card">
+  <span class="label" data-lang="en">Pet project on open data · UCI Online Retail II, CC BY 4.0</span>
+  <span class="label" data-lang="ru">Учебный проект на открытых данных · UCI Online Retail II, CC BY 4.0</span>
+  <h3 data-lang="en">Demand forecast and reorder policy</h3>
+  <h3 data-lang="ru">Прогноз спроса и точка дозаказа</h3>
+  <p data-lang="en"><b>Question:</b> which forecast should drive weekly re-orders of 50 best-sellers, and how much safety stock is needed?
+  Backtest of 6 methods over 26 weeks, safety stock from forecast errors, inventory simulation on real demand (SQL + Python).</p>
+  <p data-lang="ru"><b>Задача:</b> по какому прогнозу еженедельно дозаказывать 50 ходовых товаров и сколько держать страхового запаса?
+  Проверка 6 методов на 26 неделях истории, страховой запас по ошибкам прогноза, симуляция заказов на реальном спросе (SQL + Python).</p>
+  <div class="kpis">
+    <div class="kpi"><b>−22% → −13%</b><span data-lang="en">November forecast bias: moving average → blend</span><span data-lang="ru">смещение прогноза в ноябре: среднее → смесь</span></div>
+    <div class="kpi"><b>92.1% → 94.8%</b><span data-lang="en">fill rate in the simulation</span><span data-lang="ru">доля закрытого спроса в симуляции</span></div>
+    <div class="kpi"><b>−33%</b><span data-lang="en">product-weeks with a stock-out</span><span data-lang="ru">недель с нехваткой товара</span></div>
+    <div class="kpi"><b>−19%</b><span data-lang="en">stock needed for the same service level</span><span data-lang="ru">запаса нужно для того же сервиса</span></div>
+  </div>
+  <img src="assets/p3_service_vs_stock.png" alt="Service level vs stock for two forecasts" loading="lazy">
+  <p data-lang="en"><b>Result:</b> drive orders by a blend of an 8-week moving average and a seasonal forecast: same accuracy (WAPE ≈ 39%),
+  far less under-forecasting before the peak. Lead time and service level are assumptions; effects are simulated.</p>
+  <p data-lang="ru"><b>Результат:</b> заказывать по смеси скользящего среднего за 8 недель и сезонного прогноза: точность та же (WAPE ≈ 39%),
+  а перед пиком прогноз занижается гораздо меньше. Срок поставки и уровень сервиса — допущения, эффект получен в симуляции.</p>
+  <div class="links">
+    <a href="https://github.com/hotspur84msk/demand-forecast-reorder-point"><span data-lang="en">Code &amp; full write-up →</span><span data-lang="ru">Код и полный разбор →</span></a>
+  </div>
+</article>
 
 <h2><span data-lang="en">Education</span><span data-lang="ru">Образование</span></h2>
 <ul class="facts" data-lang="en">
