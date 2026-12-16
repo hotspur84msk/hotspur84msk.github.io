@@ -231,6 +231,31 @@ and cost auditor at Hyatt Hotels Corporation (2006–2020).</p>
   </div>
 </article>
 
+<article class="card">
+  <span class="label" data-lang="en">Pet project on open data · Lending Club loan data, CC0</span>
+  <span class="label" data-lang="ru">Учебный проект на открытых данных · Lending Club loan data, CC0</span>
+  <h3 data-lang="en">Consumer lending: funnel, vintages and a default model</h3>
+  <h3 data-lang="ru">Кредиты: воронка, винтажи и модель дефолта</h3>
+  <p data-lang="en"><b>Question:</b> how does approval behave as demand grows, are new vintages riskier, which grades make money,
+  and should the riskiest approvals be declined? SQL on ~30M rows (DuckDB + Parquet), vintage curves, unit economics, out-of-time logistic regression, A/B sizing. Built with an AI agent (Claude Code).</p>
+  <p data-lang="ru"><b>Задача:</b> как меняется одобрение при росте спроса, рискованнее ли новые винтажи, какие грейды приносят деньги
+  и стоит ли отказывать самым рискованным? SQL на ~30 млн строк (DuckDB + Parquet), винтажные кривые, юнит-экономика, логистическая регрессия с проверкой на следующем годе, расчёт A/B. Сделано с AI-агентом (Claude Code).</p>
+  <div class="kpis">
+    <div class="kpi"><b>12.9% → 5.0%</b><span data-lang="en">approval rate 2015 → 2018 as applications tripled</span><span data-lang="ru">одобрение 2015 → 2018 при утроении заявок</span></div>
+    <div class="kpi"><b>+49%</b><span data-lang="en">12-month default: 2016 vs 2013 vintages</span><span data-lang="ru">дефолт к 12 мес.: винтажи 2016 против 2013</span></div>
+    <div class="kpi"><b>0.649 vs 0.660</b><span data-lang="en">AUC: model on application data vs lender's grade</span><span data-lang="ru">AUC: модель на данных заявки против грейда кредитора</span></div>
+    <div class="kpi"><b>−$10.5M</b><span data-lang="en">profit if the riskiest 10% were declined</span><span data-lang="ru">прибыли, если отказать 10% самых рискованных</span></div>
+  </div>
+  <img src="assets/p6_vintage_curves.png" alt="Vintage curves of cumulative default" loading="lazy">
+  <p data-lang="en"><b>Result:</b> monitor vintages monthly (the 2015–2016 drift was visible by month 6–9), use the risk score for pricing and limits
+  rather than hard declines, size policy A/B tests on month-12 default with an early DPD signal.</p>
+  <p data-lang="ru"><b>Результат:</b> смотреть винтажи каждый месяц (ухудшение 2015–2016 было видно уже к 6–9-му месяцу), использовать скор для цены и лимита,
+  а не для отказа, рассчитывать A/B-тесты политики на дефолте к 12-му месяцу с ранним сигналом по просрочке.</p>
+  <div class="links">
+    <a href="https://github.com/hotspur84msk/lending-funnel-vintage-risk"><span data-lang="en">Code &amp; full write-up →</span><span data-lang="ru">Код и полный разбор →</span></a>
+  </div>
+</article>
+
 <h2><span data-lang="en">Education</span><span data-lang="ru">Образование</span></h2>
 <ul class="facts" data-lang="en">
   <li>GeekBrains: Data Analyst (2023)</li>
