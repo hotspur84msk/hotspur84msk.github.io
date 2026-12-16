@@ -205,6 +205,32 @@ and cost auditor at Hyatt Hotels Corporation (2006–2020).</p>
   </div>
 </article>
 
+<article class="card">
+  <span class="label" data-lang="en">Pet project on open data · Olist Brazilian E-Commerce, CC BY-NC-SA 4.0</span>
+  <span class="label" data-lang="ru">Учебный проект на открытых данных · Olist Brazilian E-Commerce, CC BY-NC-SA 4.0</span>
+  <h3 data-lang="en">E-commerce operations: delivery SLA and GMV forecast</h3>
+  <h3 data-lang="ru">Операции e-commerce: SLA доставки и прогноз GMV</h3>
+  <p data-lang="en"><b>Question:</b> why are orders late, which sellers and lanes need attention, and what GMV to plan for the next 12 weeks?
+  Order data mart with reconciliation checks (9 tables, 1M geolocation rows), metric catalog, seller scorecard and cohorts, GMV forecast backtest, Power BI dashboard. Built with an AI agent (Claude Code).</p>
+  <p data-lang="ru"><b>Задача:</b> почему заказы опаздывают, каким продавцам и направлениям нужно внимание и какой GMV планировать на 12 недель?
+  Витрина заказов со сверкой (9 таблиц, 1 млн строк координат), каталог метрик, рейтинг и когорты продавцов, бэктест прогноза GMV, дашборд Power BI. Сделано с AI-агентом (Claude Code).</p>
+  <div class="kpis">
+    <div class="kpi"><b>70%</b><span data-lang="en">of late orders: carrier leg, seller was on time</span><span data-lang="ru">опозданий — вина перевозчика, продавец успел</span></div>
+    <div class="kpi"><b>18% → 26%</b><span data-lang="en">at-risk sellers: share of orders → share of late orders</span><span data-lang="ru">продавцы в зоне риска: доля заказов → доля опозданий</span></div>
+    <div class="kpi"><b>9%</b><span data-lang="en">error of the 8-week GMV total (damped Holt)</span><span data-lang="ru">ошибка прогноза GMV на 8 недель</span></div>
+    <div class="kpi"><b>+10%</b><span data-lang="en">over-forecast of a linear trend after growth stopped</span><span data-lang="ru">завышение у линейного тренда после остановки роста</span></div>
+  </div>
+  <img src="assets/p5_late_root_cause.png" alt="Late deliveries by failed leg" loading="lazy">
+  <p data-lang="en"><b>Result:</b> fix the carrier leg first (stuck parcels: 29 days vs a 9-day lane norm), run an SLA programme for 125 at-risk sellers,
+  plan GMV on 8-week totals with an error band and a separate Black Friday uplift.</p>
+  <p data-lang="ru"><b>Результат:</b> сначала разбираться с перевозчиком (застрявшие посылки: 29 дней при норме 9), ввести SLA-программу для 125 продавцов в зоне риска,
+  планировать GMV по 8-недельным суммам с коридором ошибки и отдельной поправкой на Чёрную пятницу.</p>
+  <div class="links">
+    <a href="https://github.com/hotspur84msk/ecommerce-operations-gmv-forecast"><span data-lang="en">Code &amp; full write-up →</span><span data-lang="ru">Код и полный разбор →</span></a>
+    <a href="https://github.com/hotspur84msk/ecommerce-operations-gmv-forecast#5-power-bi-dashboard"><span data-lang="en">Power BI dashboard →</span><span data-lang="ru">Дашборд Power BI →</span></a>
+  </div>
+</article>
+
 <h2><span data-lang="en">Education</span><span data-lang="ru">Образование</span></h2>
 <ul class="facts" data-lang="en">
   <li>GeekBrains: Data Analyst (2023)</li>
